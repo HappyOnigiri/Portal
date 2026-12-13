@@ -1,13 +1,13 @@
 {
 	"cacheKey": "",
-	"addedLines": 169563,
-	"deletedLines": 105274,
-	"commits": 2016,
-	"mergedPRs": 144,
-	"ciRuns": 775,
+	"addedLines": 172125,
+	"deletedLines": 105471,
+	"commits": 2048,
+	"mergedPRs": 146,
+	"ciRuns": 324,
 	"extLines": {
-		".dart": 167012,
-		".sh": 1019,
+		".dart": 169568,
+		".sh": 1025,
 		".swift": 432,
 		".py": 212,
 		".kt": 30,
@@ -15,5 +15,5 @@
 		".h": 219,
 		".cpp": 467
 	},
-	"collectedAt": "2026-11-01T14:02:32.012055+00:00"
+	"collectedAt": "2026-12-13T12:07:41.337532+00:00"
 }
