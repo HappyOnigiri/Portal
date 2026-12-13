@@ -1,8 +1,8 @@
 {
 	"version": 2,
 	"rangeStart": "2018-04-30",
-	"rangeEnd": "2026-12-12",
-	"collectedAt": "2026-12-12T17:01:19.007Z",
+	"rangeEnd": "2026-12-13",
+	"collectedAt": "2026-12-13T17:01:39.269Z",
 	"repositoryCount": 33,
 	"daily": [
 		{
@@ -22639,24 +22639,24 @@
 		},
 		{
 			"date": "2026-01-27",
-			"changedLines": 2000,
-			"commits": 28,
+			"changedLines": 2218,
+			"commits": 29,
 			"mergedPRs": 0,
 			"ciRuns": 0,
 			"incomplete": ["ciRuns"]
 		},
 		{
 			"date": "2026-01-28",
-			"changedLines": 684,
-			"commits": 25,
+			"changedLines": 699,
+			"commits": 28,
 			"mergedPRs": 1,
 			"ciRuns": 0,
 			"incomplete": ["ciRuns"]
 		},
 		{
 			"date": "2026-01-29",
-			"changedLines": 537,
-			"commits": 18,
+			"changedLines": 563,
+			"commits": 21,
 			"mergedPRs": 0,
 			"ciRuns": 0,
 			"incomplete": ["ciRuns"]
@@ -22711,16 +22711,16 @@
 		},
 		{
 			"date": "2026-02-05",
-			"changedLines": 64,
-			"commits": 3,
+			"changedLines": 171,
+			"commits": 6,
 			"mergedPRs": 2,
 			"ciRuns": 2,
 			"incomplete": ["ciRuns"]
 		},
 		{
 			"date": "2026-02-06",
-			"changedLines": 0,
-			"commits": 0,
+			"changedLines": 549,
+			"commits": 2,
 			"mergedPRs": 0,
 			"ciRuns": 0,
 			"incomplete": ["ciRuns"]
@@ -22767,8 +22767,8 @@
 		},
 		{
 			"date": "2026-02-12",
-			"changedLines": 59,
-			"commits": 9,
+			"changedLines": 328,
+			"commits": 16,
 			"mergedPRs": 2,
 			"ciRuns": 0,
 			"incomplete": ["ciRuns"]
@@ -22823,8 +22823,8 @@
 		},
 		{
 			"date": "2026-02-19",
-			"changedLines": 396,
-			"commits": 12,
+			"changedLines": 413,
+			"commits": 16,
 			"mergedPRs": 3,
 			"ciRuns": 0,
 			"incomplete": ["ciRuns"]
@@ -23112,7 +23112,7 @@
 		{
 			"date": "2026-03-27",
 			"changedLines": 6245,
-			"commits": 62,
+			"commits": 63,
 			"mergedPRs": 19,
 			"ciRuns": 541,
 			"incomplete": ["ciRuns"]
@@ -23471,8 +23471,8 @@
 		},
 		{
 			"date": "2026-05-11",
-			"changedLines": 15,
-			"commits": 2,
+			"changedLines": 25,
+			"commits": 4,
 			"mergedPRs": 4,
 			"ciRuns": 62,
 			"incomplete": ["ciRuns"]
@@ -23775,8 +23775,8 @@
 		},
 		{
 			"date": "2026-06-18",
-			"changedLines": 60,
-			"commits": 6,
+			"changedLines": 209297,
+			"commits": 12,
 			"mergedPRs": 1,
 			"ciRuns": 168,
 			"incomplete": ["ciRuns"]
@@ -23919,16 +23919,16 @@
 		},
 		{
 			"date": "2026-07-06",
-			"changedLines": 163,
-			"commits": 10,
+			"changedLines": 458,
+			"commits": 19,
 			"mergedPRs": 1,
 			"ciRuns": 186,
 			"incomplete": ["ciRuns"]
 		},
 		{
 			"date": "2026-07-07",
-			"changedLines": 298,
-			"commits": 12,
+			"changedLines": 304,
+			"commits": 13,
 			"mergedPRs": 5,
 			"ciRuns": 352,
 			"incomplete": ["ciRuns"]
@@ -23975,24 +23975,24 @@
 		},
 		{
 			"date": "2026-07-13",
-			"changedLines": 4617,
-			"commits": 20,
+			"changedLines": 6747,
+			"commits": 39,
 			"mergedPRs": 5,
 			"ciRuns": 366,
 			"incomplete": ["ciRuns"]
 		},
 		{
 			"date": "2026-07-14",
-			"changedLines": 9,
-			"commits": 2,
+			"changedLines": 1909,
+			"commits": 22,
 			"mergedPRs": 2,
 			"ciRuns": 292,
 			"incomplete": ["ciRuns"]
 		},
 		{
 			"date": "2026-07-15",
-			"changedLines": 1924,
-			"commits": 25,
+			"changedLines": 3758,
+			"commits": 62,
 			"mergedPRs": 2,
 			"ciRuns": 360,
 			"incomplete": ["ciRuns"]
@@ -24007,8 +24007,8 @@
 		},
 		{
 			"date": "2026-07-17",
-			"changedLines": 1172,
-			"commits": 10,
+			"changedLines": 1205,
+			"commits": 18,
 			"mergedPRs": 7,
 			"ciRuns": 213,
 			"incomplete": ["ciRuns"]
@@ -24039,8 +24039,8 @@
 		},
 		{
 			"date": "2026-07-21",
-			"changedLines": 3193,
-			"commits": 19,
+			"changedLines": 3345,
+			"commits": 27,
 			"mergedPRs": 7,
 			"ciRuns": 446,
 			"incomplete": ["ciRuns"]
@@ -24056,23 +24056,23 @@
 		{
 			"date": "2026-07-23",
 			"changedLines": 2336,
-			"commits": 31,
+			"commits": 32,
 			"mergedPRs": 18,
 			"ciRuns": 257,
 			"incomplete": ["ciRuns"]
 		},
 		{
 			"date": "2026-07-24",
-			"changedLines": 0,
-			"commits": 1,
+			"changedLines": 2341,
+			"commits": 16,
 			"mergedPRs": 8,
 			"ciRuns": 189,
 			"incomplete": ["ciRuns"]
 		},
 		{
 			"date": "2026-07-25",
-			"changedLines": 1060,
-			"commits": 8,
+			"changedLines": 1062,
+			"commits": 10,
 			"mergedPRs": 8,
 			"ciRuns": 87,
 			"incomplete": ["ciRuns"]
@@ -24095,32 +24095,32 @@
 		},
 		{
 			"date": "2026-07-28",
-			"changedLines": 1260,
-			"commits": 8,
+			"changedLines": 2618,
+			"commits": 33,
 			"mergedPRs": 1,
 			"ciRuns": 149,
 			"incomplete": ["ciRuns"]
 		},
 		{
 			"date": "2026-07-29",
-			"changedLines": 42,
-			"commits": 3,
+			"changedLines": 46,
+			"commits": 4,
 			"mergedPRs": 1,
 			"ciRuns": 103,
 			"incomplete": ["ciRuns"]
 		},
 		{
 			"date": "2026-07-30",
-			"changedLines": 2800,
-			"commits": 15,
+			"changedLines": 2824,
+			"commits": 21,
 			"mergedPRs": 2,
 			"ciRuns": 132,
 			"incomplete": ["ciRuns"]
 		},
 		{
 			"date": "2026-07-31",
-			"changedLines": 740,
-			"commits": 9,
+			"changedLines": 1170,
+			"commits": 16,
 			"mergedPRs": 1,
 			"ciRuns": 107,
 			"incomplete": ["ciRuns"]
@@ -24143,32 +24143,32 @@
 		},
 		{
 			"date": "2026-08-03",
-			"changedLines": 11708,
-			"commits": 61,
+			"changedLines": 12542,
+			"commits": 71,
 			"mergedPRs": 15,
 			"ciRuns": 537,
 			"incomplete": ["ciRuns"]
 		},
 		{
 			"date": "2026-08-04",
-			"changedLines": 6215,
-			"commits": 17,
+			"changedLines": 6225,
+			"commits": 20,
 			"mergedPRs": 5,
 			"ciRuns": 207,
 			"incomplete": ["ciRuns"]
 		},
 		{
 			"date": "2026-08-05",
-			"changedLines": 3253,
-			"commits": 27,
+			"changedLines": 3617,
+			"commits": 32,
 			"mergedPRs": 4,
 			"ciRuns": 231,
 			"incomplete": ["ciRuns"]
 		},
 		{
 			"date": "2026-08-06",
-			"changedLines": 2024,
-			"commits": 16,
+			"changedLines": 2475,
+			"commits": 33,
 			"mergedPRs": 11,
 			"ciRuns": 285,
 			"incomplete": ["ciRuns"]
@@ -24199,8 +24199,8 @@
 		},
 		{
 			"date": "2026-08-10",
-			"changedLines": 1174,
-			"commits": 30,
+			"changedLines": 1492,
+			"commits": 45,
 			"mergedPRs": 2,
 			"ciRuns": 310,
 			"incomplete": ["ciRuns"]
@@ -24215,24 +24215,24 @@
 		},
 		{
 			"date": "2026-08-12",
-			"changedLines": 7611,
-			"commits": 80,
+			"changedLines": 7624,
+			"commits": 81,
 			"mergedPRs": 11,
 			"ciRuns": 152,
 			"incomplete": ["ciRuns"]
 		},
 		{
 			"date": "2026-08-13",
-			"changedLines": 2440,
-			"commits": 20,
+			"changedLines": 2504,
+			"commits": 26,
 			"mergedPRs": 13,
 			"ciRuns": 375,
 			"incomplete": ["ciRuns"]
 		},
 		{
 			"date": "2026-08-14",
-			"changedLines": 4703,
-			"commits": 28,
+			"changedLines": 5874,
+			"commits": 50,
 			"mergedPRs": 10,
 			"ciRuns": 316,
 			"incomplete": ["ciRuns"]
@@ -24255,8 +24255,8 @@
 		},
 		{
 			"date": "2026-08-17",
-			"changedLines": 73,
-			"commits": 8,
+			"changedLines": 254,
+			"commits": 12,
 			"mergedPRs": 17,
 			"ciRuns": 156,
 			"incomplete": ["ciRuns"]
@@ -24271,8 +24271,8 @@
 		},
 		{
 			"date": "2026-08-19",
-			"changedLines": 362,
-			"commits": 5,
+			"changedLines": 424,
+			"commits": 8,
 			"mergedPRs": 7,
 			"ciRuns": 72,
 			"incomplete": ["ciRuns"]
@@ -24280,23 +24280,23 @@
 		{
 			"date": "2026-08-20",
 			"changedLines": 411,
-			"commits": 19,
+			"commits": 20,
 			"mergedPRs": 5,
 			"ciRuns": 189,
 			"incomplete": ["ciRuns"]
 		},
 		{
 			"date": "2026-08-21",
-			"changedLines": 78,
-			"commits": 4,
+			"changedLines": 4369,
+			"commits": 27,
 			"mergedPRs": 4,
 			"ciRuns": 182,
 			"incomplete": ["ciRuns"]
 		},
 		{
 			"date": "2026-08-22",
-			"changedLines": 483,
-			"commits": 7,
+			"changedLines": 1523,
+			"commits": 48,
 			"mergedPRs": 2,
 			"ciRuns": 132,
 			"incomplete": ["ciRuns"]
@@ -24311,16 +24311,16 @@
 		},
 		{
 			"date": "2026-08-24",
-			"changedLines": 648,
-			"commits": 18,
+			"changedLines": 668,
+			"commits": 21,
 			"mergedPRs": 6,
 			"ciRuns": 181,
 			"incomplete": ["ciRuns"]
 		},
 		{
 			"date": "2026-08-25",
-			"changedLines": 671,
-			"commits": 7,
+			"changedLines": 695,
+			"commits": 11,
 			"mergedPRs": 2,
 			"ciRuns": 223,
 			"incomplete": ["ciRuns"]
@@ -24343,8 +24343,8 @@
 		},
 		{
 			"date": "2026-08-28",
-			"changedLines": 8050,
-			"commits": 55,
+			"changedLines": 10554,
+			"commits": 93,
 			"mergedPRs": 16,
 			"ciRuns": 239,
 			"incomplete": ["ciRuns"]
@@ -24367,8 +24367,8 @@
 		},
 		{
 			"date": "2026-08-31",
-			"changedLines": 3683,
-			"commits": 19,
+			"changedLines": 6513,
+			"commits": 48,
 			"mergedPRs": 18,
 			"ciRuns": 232,
 			"incomplete": ["ciRuns"]
@@ -24391,16 +24391,16 @@
 		},
 		{
 			"date": "2026-09-03",
-			"changedLines": 47578,
-			"commits": 116,
+			"changedLines": 47708,
+			"commits": 123,
 			"mergedPRs": 10,
 			"ciRuns": 220,
 			"incomplete": ["ciRuns"]
 		},
 		{
 			"date": "2026-09-04",
-			"changedLines": 45306,
-			"commits": 218,
+			"changedLines": 45397,
+			"commits": 223,
 			"mergedPRs": 33,
 			"ciRuns": 245,
 			"incomplete": ["ciRuns"]
@@ -24431,32 +24431,32 @@
 		},
 		{
 			"date": "2026-09-08",
-			"changedLines": 60416,
-			"commits": 182,
+			"changedLines": 60441,
+			"commits": 184,
 			"mergedPRs": 78,
 			"ciRuns": 407,
 			"incomplete": ["ciRuns"]
 		},
 		{
 			"date": "2026-09-09",
-			"changedLines": 34542,
-			"commits": 149,
+			"changedLines": 35299,
+			"commits": 158,
 			"mergedPRs": 44,
 			"ciRuns": 384,
 			"incomplete": ["ciRuns"]
 		},
 		{
 			"date": "2026-09-10",
-			"changedLines": 19241,
-			"commits": 85,
+			"changedLines": 22138,
+			"commits": 112,
 			"mergedPRs": 41,
 			"ciRuns": 477,
 			"incomplete": ["ciRuns"]
 		},
 		{
 			"date": "2026-09-11",
-			"changedLines": 19070,
-			"commits": 108,
+			"changedLines": 19375,
+			"commits": 115,
 			"mergedPRs": 53,
 			"ciRuns": 644,
 			"incomplete": ["ciRuns"]
@@ -24479,16 +24479,16 @@
 		},
 		{
 			"date": "2026-09-14",
-			"changedLines": 29827,
-			"commits": 108,
+			"changedLines": 30740,
+			"commits": 118,
 			"mergedPRs": 40,
 			"ciRuns": 515,
 			"incomplete": ["ciRuns"]
 		},
 		{
 			"date": "2026-09-15",
-			"changedLines": 25917,
-			"commits": 62,
+			"changedLines": 26350,
+			"commits": 68,
 			"mergedPRs": 33,
 			"ciRuns": 459,
 			"incomplete": ["ciRuns"]
@@ -24503,24 +24503,24 @@
 		},
 		{
 			"date": "2026-09-17",
-			"changedLines": 3638,
-			"commits": 24,
+			"changedLines": 3918,
+			"commits": 27,
 			"mergedPRs": 39,
 			"ciRuns": 334,
 			"incomplete": ["ciRuns"]
 		},
 		{
 			"date": "2026-09-18",
-			"changedLines": 0,
-			"commits": 0,
+			"changedLines": 6,
+			"commits": 2,
 			"mergedPRs": 2,
 			"ciRuns": 49,
 			"incomplete": ["ciRuns"]
 		},
 		{
 			"date": "2026-09-19",
-			"changedLines": 14076,
-			"commits": 73,
+			"changedLines": 17596,
+			"commits": 93,
 			"mergedPRs": 38,
 			"ciRuns": 361,
 			"incomplete": ["ciRuns"]
@@ -24551,24 +24551,24 @@
 		},
 		{
 			"date": "2026-09-23",
-			"changedLines": 56997,
-			"commits": 171,
+			"changedLines": 57129,
+			"commits": 172,
 			"mergedPRs": 53,
 			"ciRuns": 399,
 			"incomplete": ["ciRuns", "mergedPRs", "changedLines", "commits"]
 		},
 		{
 			"date": "2026-09-24",
-			"changedLines": 13678,
-			"commits": 23,
+			"changedLines": 14111,
+			"commits": 27,
 			"mergedPRs": 8,
 			"ciRuns": 107,
 			"incomplete": ["ciRuns", "mergedPRs", "changedLines", "commits"]
 		},
 		{
 			"date": "2026-09-25",
-			"changedLines": 5180,
-			"commits": 33,
+			"changedLines": 5259,
+			"commits": 38,
 			"mergedPRs": 17,
 			"ciRuns": 152,
 			"incomplete": ["ciRuns", "mergedPRs", "changedLines", "commits"]
@@ -24599,8 +24599,8 @@
 		},
 		{
 			"date": "2026-09-29",
-			"changedLines": 0,
-			"commits": 3,
+			"changedLines": 71,
+			"commits": 6,
 			"mergedPRs": 1,
 			"ciRuns": 53,
 			"incomplete": ["ciRuns", "mergedPRs", "changedLines", "commits"]
@@ -24615,8 +24615,8 @@
 		},
 		{
 			"date": "2026-10-01",
-			"changedLines": 0,
-			"commits": 0,
+			"changedLines": 429,
+			"commits": 9,
 			"mergedPRs": 0,
 			"ciRuns": 195,
 			"incomplete": ["ciRuns", "mergedPRs", "changedLines", "commits"]
@@ -24655,16 +24655,16 @@
 		},
 		{
 			"date": "2026-10-06",
-			"changedLines": 1200,
-			"commits": 16,
+			"changedLines": 1635,
+			"commits": 20,
 			"mergedPRs": 5,
 			"ciRuns": 70,
 			"incomplete": ["ciRuns", "mergedPRs", "changedLines", "commits"]
 		},
 		{
 			"date": "2026-10-07",
-			"changedLines": 11885,
-			"commits": 14,
+			"changedLines": 12106,
+			"commits": 18,
 			"mergedPRs": 3,
 			"ciRuns": 78,
 			"incomplete": ["ciRuns", "mergedPRs", "changedLines", "commits"]
@@ -24735,8 +24735,8 @@
 		},
 		{
 			"date": "2026-10-16",
-			"changedLines": 379,
-			"commits": 4,
+			"changedLines": 381,
+			"commits": 5,
 			"mergedPRs": 4,
 			"ciRuns": 145,
 			"incomplete": ["ciRuns", "mergedPRs", "changedLines", "commits"]
@@ -24783,72 +24783,72 @@
 		},
 		{
 			"date": "2026-10-22",
-			"changedLines": 8,
-			"commits": 9,
+			"changedLines": 290,
+			"commits": 22,
 			"mergedPRs": 19,
 			"ciRuns": 311,
 			"incomplete": ["ciRuns", "mergedPRs", "changedLines", "commits"]
 		},
 		{
 			"date": "2026-10-23",
-			"changedLines": 908,
-			"commits": 10,
+			"changedLines": 2050,
+			"commits": 23,
 			"mergedPRs": 12,
 			"ciRuns": 366,
 			"incomplete": ["ciRuns", "mergedPRs", "changedLines", "commits"]
 		},
 		{
 			"date": "2026-10-24",
-			"changedLines": 2130,
-			"commits": 11,
+			"changedLines": 2408,
+			"commits": 23,
 			"mergedPRs": 1,
 			"ciRuns": 216,
 			"incomplete": ["ciRuns", "mergedPRs", "changedLines", "commits"]
 		},
 		{
 			"date": "2026-10-25",
-			"changedLines": 38872,
-			"commits": 65,
+			"changedLines": 42317,
+			"commits": 82,
 			"mergedPRs": 28,
 			"ciRuns": 414,
 			"incomplete": ["ciRuns", "mergedPRs", "changedLines", "commits"]
 		},
 		{
 			"date": "2026-10-26",
-			"changedLines": 5570,
-			"commits": 28,
+			"changedLines": 5593,
+			"commits": 30,
 			"mergedPRs": 22,
 			"ciRuns": 510,
 			"incomplete": ["ciRuns", "mergedPRs", "changedLines", "commits"]
 		},
 		{
 			"date": "2026-10-27",
-			"changedLines": 3018,
-			"commits": 18,
+			"changedLines": 4592,
+			"commits": 34,
 			"mergedPRs": 32,
 			"ciRuns": 424,
 			"incomplete": ["ciRuns", "mergedPRs", "changedLines", "commits"]
 		},
 		{
 			"date": "2026-10-28",
-			"changedLines": 138,
-			"commits": 15,
+			"changedLines": 2919,
+			"commits": 31,
 			"mergedPRs": 19,
 			"ciRuns": 395,
 			"incomplete": ["ciRuns", "mergedPRs", "changedLines", "commits"]
 		},
 		{
 			"date": "2026-10-29",
-			"changedLines": 2122,
-			"commits": 10,
+			"changedLines": 16955,
+			"commits": 22,
 			"mergedPRs": 22,
 			"ciRuns": 640,
 			"incomplete": ["ciRuns", "mergedPRs", "changedLines", "commits"]
 		},
 		{
 			"date": "2026-10-30",
-			"changedLines": 6,
-			"commits": 1,
+			"changedLines": 2184,
+			"commits": 11,
 			"mergedPRs": 7,
 			"ciRuns": 279,
 			"incomplete": ["ciRuns", "mergedPRs", "changedLines", "commits"]
@@ -24863,314 +24863,314 @@
 		},
 		{
 			"date": "2026-11-01",
-			"changedLines": 3288,
-			"commits": 17,
-			"mergedPRs": 13,
-			"ciRuns": 124,
-			"incomplete": ["ciRuns", "changedLines", "commits", "mergedPRs"]
+			"changedLines": 5122,
+			"commits": 25,
+			"mergedPRs": 17,
+			"ciRuns": 163,
+			"incomplete": ["ciRuns", "mergedPRs", "changedLines", "commits"]
 		},
 		{
 			"date": "2026-11-02",
 			"changedLines": 0,
 			"commits": 0,
-			"mergedPRs": 3,
-			"ciRuns": 33,
-			"incomplete": ["ciRuns", "changedLines", "commits", "mergedPRs"]
+			"mergedPRs": 4,
+			"ciRuns": 89,
+			"incomplete": ["ciRuns", "mergedPRs", "changedLines", "commits"]
 		},
 		{
 			"date": "2026-11-03",
-			"changedLines": 11867,
-			"commits": 15,
-			"mergedPRs": 8,
-			"ciRuns": 66,
-			"incomplete": ["ciRuns", "changedLines", "commits", "mergedPRs"]
+			"changedLines": 11869,
+			"commits": 16,
+			"mergedPRs": 9,
+			"ciRuns": 183,
+			"incomplete": ["ciRuns", "mergedPRs", "changedLines", "commits"]
 		},
 		{
 			"date": "2026-11-04",
-			"changedLines": 2624,
-			"commits": 4,
-			"mergedPRs": 3,
-			"ciRuns": 42,
-			"incomplete": ["ciRuns", "changedLines", "commits", "mergedPRs"]
+			"changedLines": 3637,
+			"commits": 33,
+			"mergedPRs": 11,
+			"ciRuns": 529,
+			"incomplete": ["ciRuns", "mergedPRs", "changedLines", "commits"]
 		},
 		{
 			"date": "2026-11-05",
-			"changedLines": 0,
-			"commits": 1,
-			"mergedPRs": 3,
-			"ciRuns": 34,
-			"incomplete": ["ciRuns", "changedLines", "commits", "mergedPRs"]
+			"changedLines": 31,
+			"commits": 4,
+			"mergedPRs": 8,
+			"ciRuns": 304,
+			"incomplete": ["ciRuns", "mergedPRs", "changedLines", "commits"]
 		},
 		{
 			"date": "2026-11-06",
-			"changedLines": 854,
-			"commits": 1,
-			"mergedPRs": 2,
-			"ciRuns": 28,
-			"incomplete": ["ciRuns", "changedLines", "commits", "mergedPRs"]
+			"changedLines": 14930,
+			"commits": 27,
+			"mergedPRs": 26,
+			"ciRuns": 489,
+			"incomplete": ["ciRuns", "mergedPRs", "changedLines", "commits"]
 		},
 		{
 			"date": "2026-11-07",
-			"changedLines": 1162,
-			"commits": 9,
-			"mergedPRs": 8,
-			"ciRuns": 72,
-			"incomplete": ["ciRuns", "changedLines", "commits", "mergedPRs"]
+			"changedLines": 1373,
+			"commits": 11,
+			"mergedPRs": 9,
+			"ciRuns": 89,
+			"incomplete": ["ciRuns", "mergedPRs", "changedLines", "commits"]
 		},
 		{
 			"date": "2026-11-08",
-			"changedLines": 15913,
-			"commits": 17,
+			"changedLines": 16345,
+			"commits": 25,
 			"mergedPRs": 7,
-			"ciRuns": 86,
+			"ciRuns": 194,
 			"incomplete": ["ciRuns", "changedLines", "commits", "mergedPRs"]
 		},
 		{
 			"date": "2026-11-09",
-			"changedLines": 15,
-			"commits": 5,
-			"mergedPRs": 6,
-			"ciRuns": 46,
+			"changedLines": 19,
+			"commits": 7,
+			"mergedPRs": 14,
+			"ciRuns": 365,
 			"incomplete": ["ciRuns", "changedLines", "commits", "mergedPRs"]
 		},
 		{
 			"date": "2026-11-10",
-			"changedLines": 0,
-			"commits": 0,
-			"mergedPRs": 2,
-			"ciRuns": 24,
+			"changedLines": 1067,
+			"commits": 1,
+			"mergedPRs": 7,
+			"ciRuns": 310,
 			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
 		},
 		{
 			"date": "2026-11-11",
-			"changedLines": 0,
-			"commits": 0,
-			"mergedPRs": 0,
-			"ciRuns": 15,
+			"changedLines": 1992,
+			"commits": 12,
+			"mergedPRs": 3,
+			"ciRuns": 255,
 			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
 		},
 		{
 			"date": "2026-11-12",
-			"changedLines": 1700,
-			"commits": 3,
-			"mergedPRs": 3,
-			"ciRuns": 30,
+			"changedLines": 4075,
+			"commits": 33,
+			"mergedPRs": 13,
+			"ciRuns": 301,
 			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
 		},
 		{
 			"date": "2026-11-13",
-			"changedLines": 74,
-			"commits": 2,
-			"mergedPRs": 4,
-			"ciRuns": 35,
+			"changedLines": 2056,
+			"commits": 19,
+			"mergedPRs": 10,
+			"ciRuns": 256,
 			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
 		},
 		{
 			"date": "2026-11-14",
-			"changedLines": 0,
-			"commits": 0,
+			"changedLines": 71,
+			"commits": 4,
 			"mergedPRs": 2,
-			"ciRuns": 25,
+			"ciRuns": 32,
 			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
 		},
 		{
 			"date": "2026-11-15",
 			"changedLines": 0,
-			"commits": 0,
+			"commits": 2,
 			"mergedPRs": 0,
 			"ciRuns": 15,
 			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
 		},
 		{
 			"date": "2026-11-16",
-			"changedLines": 322,
-			"commits": 1,
-			"mergedPRs": 1,
-			"ciRuns": 21,
+			"changedLines": 2313,
+			"commits": 18,
+			"mergedPRs": 8,
+			"ciRuns": 260,
 			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
 		},
 		{
 			"date": "2026-11-17",
-			"changedLines": 0,
-			"commits": 0,
-			"mergedPRs": 1,
-			"ciRuns": 21,
+			"changedLines": 843,
+			"commits": 4,
+			"mergedPRs": 5,
+			"ciRuns": 115,
 			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
 		},
 		{
 			"date": "2026-11-18",
-			"changedLines": 0,
-			"commits": 0,
-			"mergedPRs": 0,
-			"ciRuns": 15,
+			"changedLines": 59,
+			"commits": 6,
+			"mergedPRs": 4,
+			"ciRuns": 207,
 			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
 		},
 		{
 			"date": "2026-11-19",
-			"changedLines": 0,
-			"commits": 0,
+			"changedLines": 557,
+			"commits": 10,
 			"mergedPRs": 0,
-			"ciRuns": 15,
+			"ciRuns": 43,
 			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
 		},
 		{
 			"date": "2026-11-20",
-			"changedLines": 0,
-			"commits": 0,
-			"mergedPRs": 0,
-			"ciRuns": 15,
+			"changedLines": 1264,
+			"commits": 9,
+			"mergedPRs": 5,
+			"ciRuns": 193,
 			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
 		},
 		{
 			"date": "2026-11-21",
-			"changedLines": 2824,
-			"commits": 18,
-			"mergedPRs": 5,
+			"changedLines": 3738,
+			"commits": 53,
+			"mergedPRs": 10,
 			"ciRuns": 44,
 			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
 		},
 		{
 			"date": "2026-11-22",
-			"changedLines": 7335,
-			"commits": 24,
-			"mergedPRs": 7,
+			"changedLines": 8423,
+			"commits": 42,
+			"mergedPRs": 8,
 			"ciRuns": 80,
 			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
 		},
 		{
 			"date": "2026-11-23",
-			"changedLines": 2995,
-			"commits": 36,
-			"mergedPRs": 9,
-			"ciRuns": 85,
+			"changedLines": 3193,
+			"commits": 44,
+			"mergedPRs": 26,
+			"ciRuns": 175,
 			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
 		},
 		{
 			"date": "2026-11-24",
-			"changedLines": 0,
-			"commits": 0,
-			"mergedPRs": 3,
-			"ciRuns": 31,
+			"changedLines": 4,
+			"commits": 3,
+			"mergedPRs": 8,
+			"ciRuns": 271,
 			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
 		},
 		{
 			"date": "2026-11-25",
-			"changedLines": 181,
-			"commits": 2,
-			"mergedPRs": 2,
-			"ciRuns": 30,
+			"changedLines": 186,
+			"commits": 3,
+			"mergedPRs": 9,
+			"ciRuns": 166,
 			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
 		},
 		{
 			"date": "2026-11-26",
-			"changedLines": 0,
-			"commits": 0,
-			"mergedPRs": 0,
-			"ciRuns": 15,
+			"changedLines": 716,
+			"commits": 3,
+			"mergedPRs": 4,
+			"ciRuns": 96,
 			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
 		},
 		{
 			"date": "2026-11-27",
-			"changedLines": 111,
-			"commits": 2,
-			"mergedPRs": 0,
-			"ciRuns": 19,
+			"changedLines": 5530,
+			"commits": 31,
+			"mergedPRs": 4,
+			"ciRuns": 160,
 			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
 		},
 		{
 			"date": "2026-11-28",
-			"changedLines": 0,
-			"commits": 0,
+			"changedLines": 20,
+			"commits": 9,
 			"mergedPRs": 2,
 			"ciRuns": 21,
 			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
 		},
 		{
 			"date": "2026-11-29",
-			"changedLines": 0,
-			"commits": 0,
+			"changedLines": 142,
+			"commits": 7,
 			"mergedPRs": 0,
-			"ciRuns": 15,
+			"ciRuns": 19,
 			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
 		},
 		{
 			"date": "2026-11-30",
-			"changedLines": 0,
-			"commits": 0,
-			"mergedPRs": 0,
-			"ciRuns": 15,
+			"changedLines": 20,
+			"commits": 2,
+			"mergedPRs": 10,
+			"ciRuns": 112,
 			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
 		},
 		{
 			"date": "2026-12-01",
-			"changedLines": 0,
-			"commits": 0,
-			"mergedPRs": 0,
-			"ciRuns": 15,
+			"changedLines": 294,
+			"commits": 15,
+			"mergedPRs": 11,
+			"ciRuns": 90,
 			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
 		},
 		{
 			"date": "2026-12-02",
-			"changedLines": 0,
-			"commits": 0,
-			"mergedPRs": 0,
-			"ciRuns": 6,
+			"changedLines": 264,
+			"commits": 9,
+			"mergedPRs": 6,
+			"ciRuns": 112,
 			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
 		},
 		{
 			"date": "2026-12-03",
-			"changedLines": 0,
-			"commits": 0,
-			"mergedPRs": 0,
-			"ciRuns": 14,
+			"changedLines": 319,
+			"commits": 2,
+			"mergedPRs": 8,
+			"ciRuns": 122,
 			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
 		},
 		{
 			"date": "2026-12-04",
 			"changedLines": 85,
 			"commits": 1,
-			"mergedPRs": 0,
-			"ciRuns": 17,
+			"mergedPRs": 1,
+			"ciRuns": 106,
 			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
 		},
 		{
 			"date": "2026-12-05",
-			"changedLines": 4331,
-			"commits": 15,
-			"mergedPRs": 23,
+			"changedLines": 6729,
+			"commits": 36,
+			"mergedPRs": 24,
 			"ciRuns": 97,
 			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
 		},
 		{
 			"date": "2026-12-06",
-			"changedLines": 221,
-			"commits": 2,
+			"changedLines": 492,
+			"commits": 6,
 			"mergedPRs": 4,
 			"ciRuns": 28,
 			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
 		},
 		{
 			"date": "2026-12-07",
-			"changedLines": 0,
-			"commits": 0,
+			"changedLines": 79,
+			"commits": 1,
 			"mergedPRs": 1,
-			"ciRuns": 18,
+			"ciRuns": 72,
 			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
 		},
 		{
 			"date": "2026-12-08",
-			"changedLines": 0,
-			"commits": 0,
-			"mergedPRs": 0,
-			"ciRuns": 15,
+			"changedLines": 152,
+			"commits": 6,
+			"mergedPRs": 3,
+			"ciRuns": 315,
 			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
 		},
 		{
 			"date": "2026-12-09",
-			"changedLines": 0,
-			"commits": 0,
-			"mergedPRs": 0,
-			"ciRuns": 15,
+			"changedLines": 77,
+			"commits": 5,
+			"mergedPRs": 9,
+			"ciRuns": 541,
 			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
 		},
 		{
@@ -25178,7 +25178,7 @@
 			"changedLines": 0,
 			"commits": 0,
 			"mergedPRs": 0,
-			"ciRuns": 15,
+			"ciRuns": 246,
 			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
 		},
 		{
@@ -25186,7 +25186,7 @@
 			"changedLines": 0,
 			"commits": 0,
 			"mergedPRs": 0,
-			"ciRuns": 15,
+			"ciRuns": 88,
 			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
 		},
 		{
@@ -25194,7 +25194,15 @@
 			"changedLines": 0,
 			"commits": 0,
 			"mergedPRs": 0,
-			"ciRuns": 15,
+			"ciRuns": 229,
+			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
+		},
+		{
+			"date": "2026-12-13",
+			"changedLines": 1503,
+			"commits": 15,
+			"mergedPRs": 8,
+			"ciRuns": 49,
 			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
 		}
 	]

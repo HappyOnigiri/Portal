@@ -1,15 +1,15 @@
 {
-	"cacheKey": "cff711e797b8b45f30cc2e401bd33193bf4d822e0ad3505de95acf8aa9c20396",
-	"addedLines": 259556,
-	"deletedLines": 78987,
-	"commits": 1908,
-	"mergedPRs": 517,
+	"cacheKey": "de9ab86b79a742479cb2fbf76b697a8a65c0d8e0f45ff3529ccc84d669a555d8",
+	"addedLines": 260651,
+	"deletedLines": 79395,
+	"commits": 1927,
+	"mergedPRs": 523,
 	"ciRuns": 2500,
 	"extLines": {
-		".go": 253951,
+		".go": 255046,
 		".cjs": 3995,
 		".sh": 1365,
 		".mjs": 245
 	},
-	"collectedAt": "2026-12-06T17:01:29.924Z"
+	"collectedAt": "2026-12-13T17:01:26.581Z"
 }

@@ -1,33 +1,33 @@
 {
-	"addedLines": 1863584,
-	"deletedLines": 813875,
-	"commits": 22077,
-	"mergedPRs": 4040,
-	"ciRuns": 33566,
-	"lastUpdated": "2026-12-12T17:01:18.481Z",
+	"addedLines": 2083741,
+	"deletedLines": 975770,
+	"commits": 23994,
+	"mergedPRs": 4234,
+	"ciRuns": 32866,
+	"lastUpdated": "2026-12-13T17:01:38.883Z",
 	"languages": [
 		{
 			"id": "Go",
 			"label": "Go",
-			"value": 53,
+			"value": 49,
 			"color": "#e06952"
-		},
-		{
-			"id": "TypeScript",
-			"label": "TypeScript",
-			"value": 16,
-			"color": "#e0d552"
-		},
-		{
-			"id": "Dart",
-			"label": "Dart",
-			"value": 9,
-			"color": "#81e052"
 		},
 		{
 			"id": "Ruby",
 			"label": "Ruby",
-			"value": 9,
+			"value": 16,
+			"color": "#e0d552"
+		},
+		{
+			"id": "TypeScript",
+			"label": "TypeScript",
+			"value": 15,
+			"color": "#81e052"
+		},
+		{
+			"id": "Dart",
+			"label": "Dart",
+			"value": 8,
 			"color": "#52e08d"
 		},
 		{
@@ -39,7 +39,7 @@
 		{
 			"id": "JavaScript",
 			"label": "JavaScript",
-			"value": 5,
+			"value": 4,
 			"color": "#525ee0"
 		},
 		{
