@@ -1,15 +1,15 @@
 {
 	"cacheKey": "",
-	"addedLines": 140407,
-	"deletedLines": 75218,
-	"commits": 3873,
-	"mergedPRs": 687,
+	"addedLines": 318075,
+	"deletedLines": 226040,
+	"commits": 5116,
+	"mergedPRs": 757,
 	"ciRuns": 2500,
 	"extLines": {
-		".rb": 134796,
-		".py": 85,
-		".sh": 76,
-		".js": 5450
+		".rb": 312297,
+		".js": 5451,
+		".sh": 242,
+		".py": 85
 	},
-	"collectedAt": "2026-11-01T14:10:29.702233+00:00"
+	"collectedAt": "2026-12-13T12:43:31.737778+00:00"
 }

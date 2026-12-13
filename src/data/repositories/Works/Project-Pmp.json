@@ -1,17 +1,17 @@
 {
 	"cacheKey": "",
-	"addedLines": 24714,
-	"deletedLines": 8057,
-	"commits": 38,
-	"mergedPRs": 39,
-	"ciRuns": 146,
+	"addedLines": 32231,
+	"deletedLines": 11668,
+	"commits": 41,
+	"mergedPRs": 42,
+	"ciRuns": 160,
 	"extLines": {
-		".rb": 12380,
+		".py": 12448,
+		".rb": 17214,
+		".sh": 933,
 		".ts": 303,
-		".py": 9969,
-		".sh": 729,
 		".tsx": 1311,
 		".js": 22
 	},
-	"collectedAt": "2026-11-01T14:10:33.786681+00:00"
+	"collectedAt": "2026-12-13T12:43:35.587379+00:00"
 }
