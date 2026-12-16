@@ -1,8 +1,8 @@
 {
 	"version": 2,
-	"collectedAt": "2026-12-15T17:01:36.059Z",
+	"collectedAt": "2026-12-16T17:02:05.233Z",
 	"startDate": "2026-03-11",
-	"gitCacheKey": "3c7cc7428fd5a581bdc225d7e990a200e4b0ed18c1b49f265807cf0f984f651a:368aeda0a3642f8f83964a3e1a51923e3585388d26034a5536d51d11a6018e86",
+	"gitCacheKey": "3c7cc7428fd5a581bdc225d7e990a200e4b0ed18c1b49f265807cf0f984f651a:e374cc6d21295e603ddac5b349040dc470e3db4fc8c25d99b45dea81e5c5f453",
 	"metrics": {
 		"changedLines": {
 			"days": {
@@ -32,7 +32,7 @@
 				"2026-09-22": 70
 			},
 			"completeFrom": "2026-03-11",
-			"completeThrough": "2026-12-15"
+			"completeThrough": "2026-12-16"
 		},
 		"commits": {
 			"days": {
@@ -82,7 +82,7 @@
 				"2026-12-13": 2
 			},
 			"completeFrom": "2026-03-11",
-			"completeThrough": "2026-12-15"
+			"completeThrough": "2026-12-16"
 		},
 		"mergedPRs": {
 			"days": {
@@ -132,7 +132,7 @@
 				"2026-12-14": 1
 			},
 			"completeFrom": "2026-03-11",
-			"completeThrough": "2026-12-15"
+			"completeThrough": "2026-12-16"
 		},
 		"ciRuns": {
 			"days": {
@@ -390,10 +390,11 @@
 				"2026-12-12": 2,
 				"2026-12-13": 6,
 				"2026-12-14": 4,
-				"2026-12-15": 2
+				"2026-12-15": 2,
+				"2026-12-16": 2
 			},
 			"completeFrom": "2026-09-17",
-			"completeThrough": "2026-12-15"
+			"completeThrough": "2026-12-16"
 		}
 	}
 }
