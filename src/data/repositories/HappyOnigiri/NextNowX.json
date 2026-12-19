@@ -1,17 +1,17 @@
 {
-	"cacheKey": "f9448844e612ca5df8f31865d1b82877aaa184b3e95f6cb8046a481199d3b48f",
-	"addedLines": 116899,
-	"deletedLines": 32602,
-	"commits": 838,
-	"mergedPRs": 217,
-	"ciRuns": 1202,
+	"cacheKey": "c5a72e0135d5d7b61f12a1cb15b33101f95e2489a16f6de5013a24651e9178bb",
+	"addedLines": 117691,
+	"deletedLines": 32700,
+	"commits": 840,
+	"mergedPRs": 218,
+	"ciRuns": 1217,
 	"extLines": {
-		".tsx": 40257,
-		".ts": 16768,
-		".go": 57737,
+		".go": 58349,
+		".ts": 16834,
+		".tsx": 40371,
 		".sh": 1153,
 		".js": 906,
 		".py": 78
 	},
-	"collectedAt": "2026-12-07T17:01:26.851Z"
+	"collectedAt": "2026-12-19T17:01:45.397Z"
 }
