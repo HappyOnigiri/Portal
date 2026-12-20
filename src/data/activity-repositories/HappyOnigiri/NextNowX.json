@@ -1,8 +1,8 @@
 {
 	"version": 2,
-	"collectedAt": "2026-12-19T17:01:55.496Z",
+	"collectedAt": "2026-12-20T08:32:16.392Z",
 	"startDate": "2026-08-28",
-	"gitCacheKey": "1e7c27d9e1dcec8483a19d653fe014311ec2885217c39d5d705ef22134c1204c:aac0e904e8eedc7c16205eaa7b851dce0f7d675f89621f1b1107690f413188e3",
+	"gitCacheKey": "1e7c27d9e1dcec8483a19d653fe014311ec2885217c39d5d705ef22134c1204c:1366eabcf2b8c44ddaaa4646a14aa25cae35cdbd926e74b222670cfe5a7d9978",
 	"metrics": {
 		"changedLines": {
 			"days": {
