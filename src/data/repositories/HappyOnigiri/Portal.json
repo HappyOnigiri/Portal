@@ -1,10 +1,10 @@
 {
-	"cacheKey": "b17f6dbc586dcdc4ffc73d5a88a64c3b3005adebefe74a25a89821b5bfe71fc6",
+	"cacheKey": "9938f47fd2727639013ccd7421967243a0c0eaa3c5de3dfe883a268f0ddce306",
 	"addedLines": 14189,
 	"deletedLines": 5532,
 	"commits": 647,
 	"mergedPRs": 161,
-	"ciRuns": 1079,
+	"ciRuns": 786,
 	"extLines": {
 		".py": 759,
 		".ts": 5830,
@@ -12,5 +12,5 @@
 		".mjs": 18,
 		".sh": 43
 	},
-	"collectedAt": "2026-12-22T17:01:39.478Z"
+	"collectedAt": "2026-12-23T17:01:15.505Z"
 }
