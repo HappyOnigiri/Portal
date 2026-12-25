@@ -1,8 +1,8 @@
 {
 	"version": 2,
 	"rangeStart": "2018-04-30",
-	"rangeEnd": "2026-12-24",
-	"collectedAt": "2026-12-24T17:01:54.052Z",
+	"rangeEnd": "2026-12-25",
+	"collectedAt": "2026-12-25T17:01:57.511Z",
 	"repositoryCount": 34,
 	"daily": [
 		{
@@ -25291,6 +25291,14 @@
 			"commits": 144,
 			"mergedPRs": 3,
 			"ciRuns": 258,
+			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
+		},
+		{
+			"date": "2026-12-25",
+			"changedLines": 13077,
+			"commits": 66,
+			"mergedPRs": 0,
+			"ciRuns": 119,
 			"incomplete": ["changedLines", "commits", "mergedPRs", "ciRuns"]
 		}
 	]

@@ -1,10 +1,10 @@
 {
-	"addedLines": 2312547,
-	"deletedLines": 1083883,
-	"commits": 25078,
+	"addedLines": 2323055,
+	"deletedLines": 1086452,
+	"commits": 25144,
 	"mergedPRs": 4255,
-	"ciRuns": 32330,
-	"lastUpdated": "2026-12-24T17:01:53.544Z",
+	"ciRuns": 32349,
+	"lastUpdated": "2026-12-25T17:01:57.025Z",
 	"languages": [
 		{
 			"id": "Go",
@@ -15,44 +15,38 @@
 		{
 			"id": "TypeScript",
 			"label": "TypeScript",
-			"value": 21,
-			"color": "#e0d552"
+			"value": 22,
+			"color": "#dde052"
 		},
 		{
 			"id": "Ruby",
 			"label": "Ruby",
 			"value": 15,
-			"color": "#81e052"
+			"color": "#63e052"
 		},
 		{
 			"id": "Dart",
 			"label": "Dart",
 			"value": 7,
-			"color": "#52e08d"
+			"color": "#52e0bb"
 		},
 		{
 			"id": "Python",
 			"label": "Python",
 			"value": 6,
-			"color": "#52c9e0"
+			"color": "#528be0"
 		},
 		{
 			"id": "JavaScript",
 			"label": "JavaScript",
 			"value": 5,
-			"color": "#525ee0"
+			"color": "#9252e0"
 		},
 		{
 			"id": "Swift",
 			"label": "Swift",
 			"value": 1,
-			"color": "#b152e0"
-		},
-		{
-			"id": "Shell",
-			"label": "Shell",
-			"value": 1,
-			"color": "#e052a5"
+			"color": "#e052b4"
 		}
 	],
 	"aiUsage": [],
