@@ -17,5 +17,12 @@
 		},
 		"completeFrom": "2026-12-20",
 		"completeThrough": "2026-12-28"
+	},
+	"HappyOnigiri/melzon": {
+		"days": {
+			"2026-05-07": 6
+		},
+		"completeFrom": "2026-09-17",
+		"completeThrough": "2026-12-28"
 	}
 }
