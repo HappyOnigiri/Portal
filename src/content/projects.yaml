@@ -99,7 +99,7 @@
   title_en: "Melchamo Slots"
   description: "リールを止めてライブRUSHを目指そう！スマホやPCで遊べる、めるちゃものスロットゲームです。"
   description_en: "Spin the reels and aim for Live Rush in this Melchamo slot game for mobile and desktop browsers."
-  image: "/images/thumbnails/melslot.webp"
+  image: "/images/thumbnails/melslot.jpg"
   image_rendering: "auto"
   url: "https://melslot.vercel.app/"
   category: "GAME"
