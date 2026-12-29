@@ -112,6 +112,7 @@
   description: "ミニゲームでポイントを貯めて、めるちゃもにプレゼントを贈ろう！通販サイト風のジョークアプリです。"
   description_en: "Earn points in mini-games and spend them on virtual gifts for Melchamo in this parody online store."
   image: "/images/thumbnails/melzon.png"
+  image_rendering: "auto"
   url: "https://melzon.vercel.app/"
   category: "APP"
   category_color: "emerald"
