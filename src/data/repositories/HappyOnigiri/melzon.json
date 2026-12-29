@@ -1,0 +1,14 @@
+{
+	"cacheKey": "07a0d652189157da3967611e7f3b2947c6bf364e104a853a6494a32607aba256",
+	"addedLines": 6559,
+	"deletedLines": 2228,
+	"commits": 109,
+	"mergedPRs": 0,
+	"ciRuns": 10,
+	"extLines": {
+		".tsx": 3984,
+		".ts": 2156,
+		".mjs": 419
+	},
+	"collectedAt": "2026-12-29T22:42:36.523Z"
+}
