@@ -94,6 +94,28 @@
   category: "PLUGIN"
   category_color: "amber"
 
+- id: "melslot"
+  title: "スロットめるちゃも"
+  title_en: "Melchamo Slots"
+  description: "リールを止めてライブRUSHを目指そう！スマホやPCで遊べる、めるちゃものスロットゲームです。"
+  description_en: "Spin the reels and aim for Live Rush in this Melchamo slot game for mobile and desktop browsers."
+  image: "/images/thumbnails/melslot.svg"
+  image_fit: contain
+  image_contain_bg: "#fff2cc"
+  url: "https://melslot.vercel.app/"
+  category: "GAME"
+  category_color: "pink"
+
+- id: "melzon"
+  title: "Melzon"
+  title_en: "Melzon"
+  description: "ミニゲームでポイントを貯めて、めるちゃもにプレゼントを贈ろう！通販サイト風のジョークアプリです。"
+  description_en: "Earn points in mini-games and spend them on virtual gifts for Melchamo in this parody online store."
+  image: "/images/thumbnails/melzon.png"
+  url: "https://melzon.vercel.app/"
+  category: "APP"
+  category_color: "emerald"
+
 - id: "mesugaki-pong"
   title: "メスガキポンポン"
   title_en: "MESUGAKI PONG"
