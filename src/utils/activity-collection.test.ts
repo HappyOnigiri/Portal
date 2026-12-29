@@ -10,6 +10,7 @@ import {
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 import { describe, expect, it } from "vitest";
+import { archivedCiRuns } from "../../scripts/collect-metrics";
 import {
 	type Api,
 	collectPulls,
@@ -336,6 +337,31 @@ describe("CIの日次履歴", () => {
 		);
 		expect(result.days).toEqual({ "2026-01-02": 1 });
 		expect(result.completeFrom).toBe("2026-01-03");
+	});
+	it("移行前のCI実績を引き継ぎ、同じ日の再集計で二重計上しない", async () => {
+		const history = archivedCiRuns("HappyOnigiri/melslot");
+		expect(archivedCiRuns("other/melslot")).toBeUndefined();
+		const request: Api = async <T>() =>
+			({
+				total_count: 1,
+				runs: [
+					{ id: 1, created_at: "2026-12-29T08:50:18Z", login: "HappyOnigiri" },
+				],
+			}) as T;
+		const collect = (previous: typeof history) =>
+			collectRuns(
+				request,
+				"HappyOnigiri/melslot",
+				[],
+				"2026-12-13",
+				"2026-12-29",
+				"2026-12-30",
+				previous,
+			);
+		const result = await collect(history);
+		expect(result.days["2026-12-29"]).toBe(1);
+		expect(Object.values(result.days).reduce((a, b) => a + b, 0)).toBe(1864);
+		expect(await collect(result)).toEqual(result);
 	});
 	it("取得済みrunがAPIから消えても過去のアーカイブを維持する", async () => {
 		const request: Api = async <T>() => ({ total_count: 0, runs: [] }) as T;

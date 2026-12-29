@@ -24,6 +24,7 @@ import {
 } from "../src/utils/activity.ts";
 import {
 	type AuthorConfig,
+	archivedCiRuns,
 	detectGitHubRepoId,
 	getExcludedPatterns,
 	isExcluded,
@@ -369,9 +370,11 @@ async function collectRepository(
 		`repos/${repo}/commits/${encodeURIComponent(meta.default_branch)}`,
 		"{sha}",
 	);
+	const history = archivedCiRuns(repo);
 	const scope = JSON.stringify({
 		version: 2,
 		repo,
+		archivedCiRuns: history,
 		author,
 		excluded: config.activityExcludeCommits ?? [],
 	});
@@ -400,7 +403,7 @@ async function collectRepository(
 					changedLines: emptySeries(),
 					commits: emptySeries(),
 					mergedPRs: emptySeries(),
-					ciRuns: emptySeries(),
+					ciRuns: history ?? emptySeries(),
 				},
 			};
 	if (!cached || cached.gitCacheKey !== `${scopeKey}:${gitCacheKey}`) {
@@ -492,7 +495,7 @@ async function collectRepository(
 							record.startDate,
 							through,
 							today,
-							cached?.metrics[metric],
+							cached?.metrics[metric] ?? history,
 						);
 		} catch {
 			// [Intended] API失敗を0で保存しない。過去のアーカイブを維持し、未取得期間は集計時に明示する。

@@ -20,6 +20,16 @@ import {
 } from "node:path";
 import { pathToFileURL } from "node:url";
 import { parseArgs, promisify } from "node:util";
+import archivedRuns from "../src/data/archived-ci-runs.json" with {
+	type: "json",
+};
+import type { MetricSeries } from "../src/utils/activity.ts";
+
+// [Intended] リポジトリを作り直した場合、移行前日までの実績だけを別途保存する。
+const archives = new Map<string, MetricSeries>(Object.entries(archivedRuns));
+export function archivedCiRuns(repo: string): MetricSeries | undefined {
+	return archives.get(repo);
+}
 
 const isMain = Boolean(
 	process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href,
@@ -1027,7 +1037,9 @@ async function main(): Promise<void> {
 
 		// コミットハッシュ取得とキャッシュ判定
 		const hash = await getMainCommitHash(repoConfig);
+		const history = archivedCiRuns(repoConfig.repo);
 		const authorScope = JSON.stringify({
+			archivedCiRuns: history,
 			emails: [...new Set(config.author?.emails ?? [])].sort(),
 			names: [...new Set(config.author?.names ?? [])].sort(),
 			github: [...new Set(config.author?.github ?? [])].sort(),
@@ -1052,10 +1064,15 @@ async function main(): Promise<void> {
 
 		// [Intended] ciRuns の取得に失敗したときは 0 を書かず既存値を維持し、
 		// cacheKey も更新しない（更新すると次回以降キャッシュヒットで再取得されず誤値が固定化する）
-		let ciRuns = metrics.ciRuns;
+		// [Intended] 取得失敗時の保存済み累計には移行前のCI実績が含まれるため、再加算しない。
+		const archivedCount = Object.values(history?.days ?? {}).reduce(
+			(sum, count) => sum + count,
+			0,
+		);
+		let ciRuns = metrics.ciRuns + archivedCount;
 		let cacheKey = hmac;
 		if (metrics.ciRunsFailed) {
-			ciRuns = readExistingCiRuns(filePath) ?? 0;
+			ciRuns = readExistingCiRuns(filePath) ?? archivedCount;
 			cacheKey = "";
 			console.error(
 				`[${displayName}] ciRuns は取得失敗のため既存値 ${ciRuns} を維持し、キャッシュを無効化します`,
