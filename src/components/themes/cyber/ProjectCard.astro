@@ -50,6 +50,7 @@ const wrapperProps = project.url
 				>
 					<Image
 						src={resolvedImage}
+						style={{ "image-rendering": project.image_rendering }}
 						data-lang-ja={`${project.title} のサムネイル`}
 						data-lang-en={`${project.title_en || project.title} thumbnail`}
 						alt={`${project.title} のサムネイル`}

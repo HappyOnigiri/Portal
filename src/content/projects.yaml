@@ -2,6 +2,30 @@
 # image_fit（省略時 cover）: cover = サムネ枠を塗りつぶし / contain = 全体を枠内に収める
 # image_contain_bg: image_fit が contain のときのレターボックス背景（任意の CSS 色。例 #ffffff / rgb(0 0 0)）。省略時はパネル背景
 
+- id: "melslot"
+  title: "スロットめるちゃも"
+  title_en: "Melchamo Slots"
+  description: "リールを止めてライブRUSHを目指そう！スマホやPCで遊べる、めるちゃものスロットゲームです。"
+  description_en: "Spin the reels and aim for Live Rush in this Melchamo slot game for mobile and desktop browsers."
+  image: "/images/thumbnails/melslot.jpg"
+  image_fit: contain
+  image_contain_bg: "#171122"
+  image_rendering: "auto"
+  url: "https://melslot.vercel.app/"
+  category: "GAME"
+  category_color: "pink"
+
+- id: "melzon"
+  title: "Melzon"
+  title_en: "Melzon"
+  description: "ミニゲームでポイントを貯めて、めるちゃもにプレゼントを贈ろう！通販サイト風のジョークアプリです。"
+  description_en: "Earn points in mini-games and spend them on virtual gifts for Melchamo in this parody online store."
+  image: "/images/thumbnails/melzon.png"
+  image_rendering: "auto"
+  url: "https://melzon.vercel.app/"
+  category: "APP"
+  category_color: "emerald"
+
 - id: "pixel-refiner"
   title: "PixelRefiner"
   title_en: "PixelRefiner"
