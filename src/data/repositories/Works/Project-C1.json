@@ -1,14 +1,14 @@
 {
 	"cacheKey": "",
-	"addedLines": 103717,
-	"deletedLines": 41028,
-	"commits": 1609,
-	"mergedPRs": 212,
+	"addedLines": 129561,
+	"deletedLines": 59300,
+	"commits": 1754,
+	"mergedPRs": 232,
 	"ciRuns": 2500,
 	"extLines": {
-		".go": 101600,
+		".go": 127444,
 		".py": 2047,
 		".sh": 70
 	},
-	"collectedAt": "2026-12-13T12:07:33.331934+00:00"
+	"collectedAt": "2026-12-30T20:50:29.249821+00:00"
 }
