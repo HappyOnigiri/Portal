@@ -4,7 +4,7 @@
 	"deletedLines": 105471,
 	"commits": 2048,
 	"mergedPRs": 146,
-	"ciRuns": 324,
+	"ciRuns": 127,
 	"extLines": {
 		".dart": 169568,
 		".sh": 1025,
@@ -15,5 +15,5 @@
 		".h": 219,
 		".cpp": 467
 	},
-	"collectedAt": "2026-12-13T12:07:41.337532+00:00"
+	"collectedAt": "2026-12-30T20:50:35.438307+00:00"
 }

@@ -3,13 +3,13 @@
 	"addedLines": 317836,
 	"deletedLines": 147058,
 	"commits": 2736,
-	"mergedPRs": 196,
-	"ciRuns": 423,
+	"mergedPRs": 198,
+	"ciRuns": 192,
 	"extLines": {
 		".go": 253760,
 		".py": 357,
 		".sh": 1632,
 		".js": 62087
 	},
-	"collectedAt": "2026-12-13T12:07:37.696544+00:00"
+	"collectedAt": "2026-12-30T20:50:32.537412+00:00"
 }
