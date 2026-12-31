@@ -1,7 +1,7 @@
 ---
-import { Image } from "astro:assets";
 import type { ImageMetadata } from "astro";
 import type { ProjectData } from "../../ProjectCard.astro";
+import ProjectThumbnail from "../../ProjectThumbnail.astro";
 
 export interface Props {
 	project: ProjectData;
@@ -53,12 +53,9 @@ const wrapperProps = project.url
 	{
 		resolvedImage && (
 			<div class="brutal-card-image" style={containBgStyle}>
-				<Image
+				<ProjectThumbnail
+					project={project}
 					src={resolvedImage}
-					alt={`${project.title} のサムネイル`}
-					data-lang-ja={`${project.title} のサムネイル`}
-					data-lang-en={`${project.title_en || project.title} thumbnail`}
-					loading="lazy"
 					width={600}
 					style={`object-fit: ${imageFit};`}
 				/>

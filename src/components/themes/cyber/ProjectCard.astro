@@ -1,7 +1,7 @@
 ---
-import { Image } from "astro:assets";
 import type { ImageMetadata } from "astro";
 import type { ProjectData } from "../../ProjectCard.astro";
+import ProjectThumbnail from "../../ProjectThumbnail.astro";
 
 interface Props {
 	project: ProjectData;
@@ -48,13 +48,9 @@ const wrapperProps = project.url
 					data-image-fit={imageFit}
 					style={containBgStyle}
 				>
-					<Image
+					<ProjectThumbnail
+						project={project}
 						src={resolvedImage}
-						style={{ "image-rendering": project.image_rendering }}
-						data-lang-ja={`${project.title} のサムネイル`}
-						data-lang-en={`${project.title_en || project.title} thumbnail`}
-						alt={`${project.title} のサムネイル`}
-						loading="lazy"
 						widths={[400, 800]}
 						sizes="(max-width: 640px) 400px, 800px"
 					/>

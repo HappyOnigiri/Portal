@@ -1,4 +1,5 @@
 # category_color の選択肢: cyan / emerald / amber / purple / blue / pink
+# image_rendering（省略時 auto）: pixelated = ドット絵の原寸 PNG を補間せずに表示
 # image_fit（省略時 cover）: cover = サムネ枠を塗りつぶし / contain = 全体を枠内に収める
 # image_contain_bg: image_fit が contain のときのレターボックス背景（任意の CSS 色。例 #ffffff / rgb(0 0 0)）。省略時はパネル背景
 
@@ -32,6 +33,7 @@
   description: "AIで生成したドット絵を、素材やアイコンとして使えるクオリティに。アンチエイリアス除去・背景透過を数秒で完了します。"
   description_en: "Optimize AI-generated pixel art into high-quality assets and icons. Complete anti-aliasing removal and background transparency in seconds."
   image: "/images/thumbnails/pixel-refiner.png"
+  image_rendering: "pixelated"
   url: "https://www.pixel-refiner.app/"
   category: "TOOL"
   category_color: "cyan"
@@ -124,6 +126,7 @@
   description: "メスガキに煽られながらやるカオスなピンポンゲーム。"
   description_en: "A chaotic PONG game where a cheeky brat taunts you."
   image: "/images/thumbnails/mesugaki-pong.png"
+  image_rendering: "pixelated"
   url: "https://mesugaki-pong.happy-onigiri.dev"
   category: "GAME"
   category_color: "pink"
@@ -134,6 +137,7 @@
   description: "回転寿司がテーマの爽快タイピングゲーム！流れてくる寿司をタイプしよう。"
   description_en: "A typing game themed around endless conveyor belt sushi! (Type Japanese using Romaji)"
   image: "/images/thumbnails/quantum-maguro.png"
+  image_rendering: "pixelated"
   url: "https://quantum-maguro.happy-onigiri.dev"
   category: "GAME"
   category_color: "pink"

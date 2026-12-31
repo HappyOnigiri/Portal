@@ -1,0 +1,49 @@
+---
+import { Image } from "astro:assets";
+import type { ImageMetadata } from "astro";
+import type { ProjectData } from "./ProjectCard.astro";
+
+interface Props {
+	project: ProjectData;
+	src: ImageMetadata;
+	width?: number;
+	widths?: number[];
+	sizes?: string;
+	class?: string;
+	style?: string;
+}
+
+const { project, src, width, widths, sizes, style, ...attributes } =
+	Astro.props;
+const labels = {
+	alt: `${project.title} のサムネイル`,
+	"data-lang-ja": `${project.title} のサムネイル`,
+	"data-lang-en": `${project.title_en || project.title} thumbnail`,
+};
+---
+
+{
+	/* [Intended] ドット絵はビルド時のリサイズや非可逆圧縮で色が混ざらないよう、原寸の PNG を使う。 */
+	project.image_rendering === "pixelated" ? (
+		<img
+			{...attributes}
+			{...labels}
+			src={src.src}
+			width={src.width}
+			height={src.height}
+			loading="lazy"
+			style={`image-rendering: pixelated; ${style ?? ""}`}
+		/>
+	) : (
+		<Image
+			{...attributes}
+			{...labels}
+			src={src}
+			style={style}
+			width={width}
+			widths={widths}
+			sizes={sizes}
+			loading="lazy"
+		/>
+	)
+}
