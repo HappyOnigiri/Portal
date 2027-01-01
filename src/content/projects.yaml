@@ -3,6 +3,18 @@
 # image_fit（省略時 cover）: cover = サムネ枠を塗りつぶし / contain = 全体を枠内に収める
 # image_contain_bg: image_fit が contain のときのレターボックス背景（任意の CSS 色。例 #ffffff / rgb(0 0 0)）。省略時はパネル背景
 
+- id: "otoshidama2027"
+  title: "ぶっ飛びお年玉2027"
+  title_en: "Melchamo’s New Year Launch 2027"
+  description: "3つの武器から1つを選んで、めるちゃもを飛ばそう！飛距離に応じてゲーム内のお年玉がもらえる運試しゲームです。"
+  description_en: "Choose one of three weapons and launch Melchamo. The farther Melchamo flies, the bigger your in-game New Year’s gift!"
+  image: "/images/thumbnails/otoshidama2027.jpg"
+  image_fit: contain
+  image_contain_bg: "#17294a"
+  url: "https://melchamoon-otoshidama2027.vercel.app/"
+  category: "GAME"
+  category_color: "pink"
+
 - id: "melslot"
   title: "スロットめるちゃも"
   title_en: "Melchamo Slots"
