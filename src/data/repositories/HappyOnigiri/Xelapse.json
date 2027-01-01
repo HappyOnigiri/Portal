@@ -1,12 +1,12 @@
 {
-	"cacheKey": "95e58eb22e762d0561e22047c535577862db9064bcbe63252c914b46639788f2",
-	"addedLines": 13629,
-	"deletedLines": 2352,
-	"commits": 238,
-	"mergedPRs": 82,
-	"ciRuns": 358,
+	"cacheKey": "8321ba5caf6b18ac4a8338a628f17aa3ffa2abdfd2b283246c036e9ce80fdb99",
+	"addedLines": 14020,
+	"deletedLines": 2379,
+	"commits": 244,
+	"mergedPRs": 84,
+	"ciRuns": 376,
 	"extLines": {
-		".swift": 13629
+		".swift": 14020
 	},
-	"collectedAt": "2026-12-19T17:01:25.891Z"
+	"collectedAt": "2027-01-01T01:33:03.247Z"
 }
